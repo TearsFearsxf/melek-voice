@@ -1,0 +1,7 @@
+dist/
+build/
+*.egg-info/
+__pycache__/
+.git/
+assets/ses_cache_test/
+*.wav
